@@ -44,4 +44,4 @@ https://www.linkedin.com
 
 ## GitHub Logo
 
-https://github.githubassets.com/images/modules/logos_page/Octocat.png "Github logo - markdown"
+github-logo.png
