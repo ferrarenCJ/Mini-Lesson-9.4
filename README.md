@@ -1,5 +1,9 @@
 # Header - README Template
 
+
+
+![GitHub Logo](github-logo.png)
+
 > ## Table of Contents
 * About the Project
 * #tools
@@ -42,6 +46,3 @@ https://github.com/ferrarenCJ
 
 https://www.linkedin.com
 
-## GitHub Logo
-
-github-logo.png
