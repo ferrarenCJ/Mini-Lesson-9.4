@@ -3,7 +3,7 @@
 > ## Table of Contents
 * About the Project
 * #tools
-* [nstallation Instructions
+* Installation Instructions
 * #contact
 
 <a class="anchor" id="about_the_project"></a>
